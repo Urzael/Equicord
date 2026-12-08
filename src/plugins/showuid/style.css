@@ -1,0 +1,25 @@
+.vc-uid-tag {
+    color: var(--text-muted);
+    -webkit-text-fill-color: var(--text-muted);
+    font-family: var(--font-primary);
+    font-weight: 500;
+    letter-spacing: normal;
+    margin-left: 0;
+    isolation: isolate;
+    text-decoration: none;
+    user-select: text;
+    white-space: pre;
+}
+
+/* Inside a mention pill, keep it a bit lighter so the pill stays readable. */
+.vc-uid-mention {
+    font-weight: 400;
+}
+
+.vc-uid-clickable {
+    cursor: pointer;
+}
+
+.vc-uid-clickable:hover {
+    text-decoration: underline;
+}
